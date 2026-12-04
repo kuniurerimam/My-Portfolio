@@ -49,6 +49,7 @@
 
 .firstSection::before {
   content: url(./images/icons.svg);
+  width: 90%;
 }
 
 
