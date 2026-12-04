@@ -8,60 +8,86 @@
 </head>
 <body>
      <nav id="Navbar">
-        <div class="portfolioText">
-             MY PORTFOLIO
+        <div id="Navbar1">
+            <div class="portfolioText">
+                MY PORTFOLIO
+            </div>
+            <div id="logo">
+                <img src="./images/logo.png">
+            </div>
         </div>
-        <div>
-            <img src="./images/Untitled design.png">
-        </div>
-        <div class="navcontent">
-            <a href="#secondSection">Skills</a>
-        </div>
-        <div class="navcontent">
-            <a href="#thirdSection">Contact</a>
+        <div id="Navbar2">
+            <div class="navcontent">
+                <a href="#secondSection">Skills</a>
+            </div>
+            <div class="navcontent">
+                <a href="#thirdSection">Contact</a>
+            </div>
         </div>
     </nav>
     <div class="firstSection">
-     <div class="introText">
-        <h1><p id="greeting">HI..., I'M </p><p id="introName">KUNI URERIMAM JOSEPH</p></h1>
-        <p id="introTextParagragh">A FULL STACK WEB DEVELOPER  </p>
-     </div>
+        <div class="introSection" >
+            <div id="profilePhoto">
+                <img src="./images/profile.jpeg">
+            </div>
+            <div class="introText">
+                <h1><p id="introName">KUNI URERIMAM JOSEPH</p></h1>
+                <p id="introTextParagragh"> DEVELOPER AND SOFTWARE ENGINEER </p>
+            </div>
+        </div>
     </div>
+    <br>
+    <br>
+    <hr>
     <div id="secondSection">
-        <div>
+        <div class="fullContainer">
             <div>
                 <h2>SKILLS</h2>
             </div>
             <div id="secondcontainer">
                 <div class="skills 1">
+                    <img src="./images/frontend.svg">
                     <h3>FRONTEND</h3>
                     <p>HTML, CSS, JAVASCRIPT, REACTJS</p>
                 </div>
                 <div class="skills 2">
+                    <img src="./images/backend.svg">
                     <h3>BACKEND</h3>
-                    <p>NODEJS, EXPRESSJS, MONGODB, POSTGRESQL</p>
+                    <p>NODEJS, EXPRESSJS, Python, Flask.</p>
                 </div>
                 <div class="skills 3">
-                    <h3>OTHERS</h3>
-                    <p>GIT, GITHUB, HEROKU</p>
-                </div>  
+                    <img src="./images/database.svg">
+                    <h3>Databases & Tools</h3>
+                    <p>PostgreSQL, MongoDB, SQLAlchemy, Git, GitHub, EJS, RESTful APIs</p>
+                </div>
             </div>
         </div>
     </div>
+    <br>
+    <br>
+    <hr>
     <div id="thirdSection">
        <div>
         <h2>CONTACT ME</h2>
        </div>
         <div>
-            PHONE:
-            +2348103067724
+            Phone:<br>
+            <img src="./images/phone.svg">+2348103067724
         </div>
         <div>
-            EMAIL:
-            kuniurerimam13@gmail.com
+            Email:<br>
+            <img src="./images/envelope.svg">kuniurerimam13@gmail.com
+        </div>
+        <div>
+            Github:<br>
+            <img src="./images/github.svg">https://github.com/kuniurerimam
+        </div>
+        <div>
+            LinkedIn:<br>
+            <img src="./images/linkedin.png">https://www.linkedin.com/in/kuni-urerimam
         </div>
     </div>
-   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
     <script src="./script.js" ></script>
 </body>
 </html>

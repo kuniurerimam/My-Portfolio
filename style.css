@@ -1,58 +1,81 @@
-/* Palette variables */
-:root{
-  --ash: #b7b7b7; /* navbar ash */
-  --milk: #dfeaf6; /* former blues -> milk */
-  --deep-blue: #1c2d4d; /* former whites -> deep-blue */
+
+/*****************************************************Nav bar css**********************************************/
+#Navbar{
+    background-color: #d9d9d9;
+    border-radius: 10px;
+    box-shadow: 2px 2px 5px 3px #1c2257, 2px 2px 5px 3px #d9d9d9;
+    position: fixed;
+    top: 10px;
+    left: 4.5vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90vw;
+    z-index: 1;
 }
 
-/* First section code */
+#Navbar1{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
 
-/* Class selectors for the first section of the portfolio page. */
+#Navbar2{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#logo>img{
+    width: 40px;
+    height: 40px;
+    vertical-align: middle;
+    margin: 0px;
+}
+
+
+
+
+/**********************************************************************First section code **********************************************************/
 .firstSection {
     display: grid;
-    grid-template-rows: auto 1fr;
-    background: linear-gradient(180deg, var(--milk), #9bb5d8, #7c9dc9);
-    min-height: 60vh;
-    border-radius: 10px 10px 0px 0px;
-    padding: 1rem;
-    box-sizing: border-box;
-}
-
-.navcontent{
-  display: inline-flex;
-  align-items: center;
-  text-align: center;
-  padding-top: 10px;
-  height: auto;
-  width: auto;
-}
-
-.navcontent>a{
-     color: var(--deep-blue);
-    font-size: 1rem;
+    grid-template-rows: 10% 90%;
+    background: linear-gradient(180deg, #000000, #030833, #1c2257);
+    background-image: url("./images/icons.svg");
+    height: 500px;
+    border-radius: 20px;
+    margin-top: 50px;
 }
 
 
 .introText {
-    color: var(--deep-blue);
-    font-size: clamp(1rem, 1.6vw, 1.5rem);
+    color: #d9d9d9;
+    font-size: 24px;
     font-weight: bold;
     text-align: center;
-    padding: 3rem 1rem;
-    height: auto;
-    box-sizing: border-box;
+    height: 120px;
 }
 
-
-.portfolioText {
-    font-size: 1rem;
-    font-weight: bold;
-    width: 70%;
-    padding-top: 1rem;
-    margin: 0 auto;
+.introSection{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 70px;
 }
 
-/* id selector for the first section of the portfolio page. */
+#profilePhoto{
+    width: 150px;
+    height: 150px;
+}
+
+#profilePhoto>img{
+    width: 150px;
+    height: 150px;
+    vertical-align: middle;
+    margin: 0px;
+    border-radius: 50%;
+}
+
 #introTextParagragh {
     font-size: 18px;
     font-weight: normal;
@@ -71,80 +94,46 @@
     pointer-events: none;
 }
 
-/* navbar */
-#Navbar {
-    position: sticky;
-    top: 0;
-    width: 100%;
-    background-color: var(--ash);
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr;
-    gap: 0.5rem;
-    align-items: center;
-    padding: 0.5rem 1rem;
-    box-sizing: border-box;
-}
 
-/* keep greeting style for any uses */
 #greeting {
-    font-size: 1.2rem;
+    font-size: 24px;
     font-weight: normal;
     margin-top: 0px;
-    color: var(--deep-blue);
 }
 
-/* tag selector for the first section of the portfolio page. */
 h1 {
     margin-bottom: 0px;
-    color: var(--deep-blue);
 }
 
 a {
     text-decoration: none;
-    color: inherit;
 }
 
 body {
-   background-color: var(--milk);
+   background-color: #d9d9d9;
 }
 
 p{
     margin: 0px;
-    color: var(--deep-blue);
-}
-
-div>img {
-    width: 50px;
-    height: 50px;
-    vertical-align: middle;
-    margin: 0px;
-}
-
-p>img {
-    width: 10px;
-    height: 10px;
-    vertical-align: middle;
-    margin: 0px 10px;
 }
 
 nav div {
     display: inline-block;
     margin: 0px 10px;
     height: fit-content;
-    color: var(--deep-blue);
+    color: #030833;
 }
 
-/*Second section code */
+
+/************************************************************Second section code **********************************************************/
 
 #secondSection {
-    background: linear-gradient(180deg, #7d9cc7, #4d6fa4) ;
-    min-height: 60vh;
+    height: 500px;
     text-align: center;
-    padding: 4rem 1rem;
-    box-sizing: border-box;
+    padding-top: 100px;
 }
 
-#secondSection>div {
+#secondSection>fullContainer {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -153,14 +142,13 @@ nav div {
 
 #secondcontainer {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, 30%);
+    grid-template-rows: repeat(1,auto);
     gap: 20px;
     justify-content: center;
     padding: 20px;
     width: 100%;
-    max-width: 1200px;
-    margin: 0 auto;
-    box-sizing: border-box;
+    height: 350px;
 }
 
 #secondcontainer>div {
@@ -172,95 +160,62 @@ nav div {
 
 
 .skills{
-    background-color: var(--milk);
+    background-color: #d9d9d9;
     border-radius: 10px;
-    padding: 1rem;
-    height: auto;
+    box-shadow: 2px 2px 5px 3px #1c2257;
+    height: 100%;
     opacity: 0;
     pointer-events: none;
 }
 
+.skills>img{
+    width: 50px;
+    height: 50px;
+    vertical-align: middle;
+    margin: 0px;
+}
+
 @media (max-width: 480px){
     .skills{
-    background-color: var(--milk);
-    border-radius: 10px;
-    height: auto;
-    width: 100%;
+        border-radius: 10px;
+        height: 50%;
+    }
 }
 
-#secondcontainer {
-  grid-template-columns: 1fr;
-}
-
-#Navbar{
-  display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
-}
-
-.navcontent{
-  justify-content: center;
-}
-
-.introText {
-  padding: 2rem .75rem;
-}
-
-.portfolioText{
-  width: 95%;
-}
-}
-
-@media (min-width: 481px) and (max-width: 834px){
+@media (min-width: 480px) and (max-width: 834px){
     .skills{
-    background-color: var(--milk);
-    border-radius: 10px;
-    height: auto;
-    width: 100%;
-}
-
-#secondcontainer {
-  grid-template-columns: repeat(2, 1fr);
-  gap: 16px;
-}
-
-#Navbar{
-  grid-template-columns: 1fr 1fr;
-}
-
-.portfolioText{
-  width: 85%;
-}
+        border-radius: 10px;
+        height: 70%;
+    }
 }
 
 
 .skills>h3{
-    font-size: 1rem;
+    font-size: 100%;
 }
 
 .skills>p{
-    font-size: 0.9rem;
+    font-size: 80%;
 }
 
 div>h2 {
-    font-size: 1.25rem;
+    font-size: 24px;
     font-weight: bold;
     margin-top: 20px;
-    display: flex;
-    justify-content: center;
-    color: var(--deep-blue);
+    text-align: center;
 }
+
+
+
 
 
 /* third section code */
 #thirdSection {
-    background: linear-gradient(180deg, #4d6fa4, #7d9cc7);
-    border-bottom: 2px solid #cfe0f2;
-    min-height: 60vh;
+    border-bottom: 2px solid #ccc;
+    height: 500px;
     border-radius: 0px 0px 10px 10px;
     text-align: center;
-    padding: 4rem 1rem;
-    box-sizing: border-box;
+    padding-top: 100px;
 }
 
 #thirdSection>div {
@@ -268,15 +223,16 @@ div>h2 {
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    text-align: left;
     padding: 10px;
-    color: var(--deep-blue);
 }
 
-/* utility: make images responsive */
-img{
-  max-width:100%;
-  height:auto;
+#thirdSection img{
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+    margin: 0px;
 }
 
-/* small refinements */
-.container{max-width:1200px;margin:0 auto;padding:0 1rem;box-sizing:border-box}
+
+
