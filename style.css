@@ -48,8 +48,9 @@
 }
 
 .firstSection::before {
-  content: url(./images/icons.svg);
-  width: 90%;
+  content: "";
+  background-image: url(./images/icons.svg);
+  background-size: 100% auto;
 }
 
 
