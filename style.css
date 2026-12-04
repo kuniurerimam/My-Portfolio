@@ -41,10 +41,14 @@
     display: grid;
     grid-template-rows: 10% 90%;
     background: linear-gradient(180deg, #000000, #030833, #1c2257);
-    background-image: url("./images/icons.svg");
+    /* background-image: url("./images/icons.svg"); */
     height: 500px;
     border-radius: 20px;
     margin-top: 50px;
+}
+
+.firstSection::before {
+  content: url(./images/icons.svg);
 }
 
 
