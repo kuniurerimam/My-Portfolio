@@ -4,14 +4,15 @@
     background-color: #d9d9d9;
     border-radius: 10px;
     box-shadow: 2px 2px 5px 3px #1c2257, 2px 2px 5px 3px #d9d9d9;
-    position: fixed;
+    position: sticky;
     top: 10px;
     left: 4.5vw;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    /* gap: 2rem; */
     width: 90vw;
-    z-index: 1;
+    z-index: 2;
 }
 
 #Navbar1{
@@ -22,8 +23,10 @@
 
 #Navbar2{
     display: flex;
-    justify-content: space-evenly;
+    justify-content: flex-end;
     align-items: center;
+    width: 20%;
+    margin-left: 0px;
 }
 
 #logo>img{
@@ -33,26 +36,46 @@
     margin: 0px;
 }
 
+nav div {
+    display: inline-block;
+    margin: 0px 10px;
+    height: fit-content;
+    color: #030833;
+}
+
+.navcontent{
+    padding: 0.3rem 1.2rem;
+    border-radius: 8px;
+    border: 1px solid #030833;
+}
+
 
 
 
 /**********************************************************************First section code **********************************************************/
 .firstSection {
+    position: relative;
     display: grid;
     grid-template-rows: 10% 90%;
     background: linear-gradient(180deg, #000000, #030833, #1c2257);
-    /* background-image: url("./images/icons.svg"); */
     height: 500px;
     border-radius: 20px;
-    margin-top: 50px;
-    position: relative;
+    margin-top: 30px;
+    overflow: hidden;
+    z-index: 0;
 }
 
 .firstSection::before {
-  content: "";
-  background-image: url(./images/icons.svg);
-  background-size: 100% auto;
-  position: absolute;
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("./images/icons.svg");
+    background-position: top center;
+    background-size: 100% auto;
+    background-repeat: no-repeat;
+    opacity: 0.25;
+    pointer-events: none;
+    z-index: -1;
 }
 
 
@@ -69,6 +92,10 @@
     flex-direction: column;
     align-items: center;
     padding: 70px;
+}
+
+.introText.projects-introText{
+    padding-top: 200px;
 }
 
 #profilePhoto{
@@ -125,12 +152,7 @@ p{
     margin: 0px;
 }
 
-nav div {
-    display: inline-block;
-    margin: 0px 10px;
-    height: fit-content;
-    color: #030833;
-}
+
 
 
 /************************************************************Second section code **********************************************************/
@@ -141,7 +163,7 @@ nav div {
     padding-top: 100px;
 }
 
-#secondSection>fullContainer {
+#secondSection>.fullContainer {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -213,20 +235,29 @@ div>h2 {
     text-align: center;
 }
 
+.project-btn-div{
+    margin-top: 20px;
+}
 
+.project-btn{
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    background-color: #1c2257;
+    color: #ffffff;
+    border-radius: 8px;
+}
 
 
 
 /* third section code */
 #thirdSection {
     border-bottom: 2px solid #ccc;
-    height: 500px;
+    height: 550px;
     border-radius: 0px 0px 10px 10px;
     text-align: center;
-    padding-top: 100px;
 }
 
-#thirdSection>div {
+#thirdContainer>div {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -240,6 +271,28 @@ div>h2 {
     height: 20px;
     vertical-align: middle;
     margin: 0px;
+}
+
+#thirdContainer{
+    width: 100%;
+    height: 100%;
+    position:relative;
+    z-index:0;
+    padding-top: 100px;
+}
+
+#thirdContainer::after{
+    content: "";
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+    background-image: url(./images/footer.png);
+    background-size: 100% 100%;
+    background-position: bottom center;
+    background-repeat: no-repeat;
+    z-index:-1;
 }
 
 
