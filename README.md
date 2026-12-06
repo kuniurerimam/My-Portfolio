@@ -12,8 +12,10 @@ The project consists of five core components: four source files (`index.html`, `
 project/
 ├── index.html
 ├── projects.html
-├── style.css
-├── script.js
+├── css/
+|    └──style.css
+├── js/
+|    └──script.js
 └── image/
 ```
 **My Portfolio website** is basically a site that showcases my skills and projects. It contains five(5); the **index.html** which as the name implies is the home page for the project which contains my name, skills and contact info. The **projects.html** which contains information about the projects i am presently working on or have finished working on. The **style.css** page that contains the styles and layout of the two html files and the **script.js** that contains the javascript code for the responsive actions of the pages.  Each of these files will be further explained below.
